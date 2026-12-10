@@ -1,6 +1,8 @@
+import Flora from './Flora'
 export default function AboutSection() {
   return (
-    <section id="about" className="relative scroll-mt-20 bg-concrete-950 py-24">
+    <section id="about" className="relative isolate scroll-mt-20 py-24">
+      <Flora side="left" />
       <div className="mx-auto grid max-w-6xl gap-12 px-6 md:grid-cols-[auto_1fr] md:items-center">
         <div className="relative mx-auto w-64 shrink-0 md:w-80">
           <div

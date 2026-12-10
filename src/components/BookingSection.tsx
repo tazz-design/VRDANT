@@ -1,10 +1,10 @@
+import Flora from './Flora'
 export default function BookingSection() {
   return (
-    <section id="booking" className="relative scroll-mt-20 overflow-hidden bg-concrete-gradient py-24">
-      <div
-        className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-moss-900/50"
-        style={{ clipPath: 'polygon(0 0, 100% 0, 100% 40%, 0 70%)' }}
-      />
+    <section id="booking" className="relative isolate scroll-mt-20 overflow-x-clip py-24">
+      <Flora side="right" hang={false} />
+      {/* soft moss wash from above (was a hard-edged angled panel) */}
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-transparent via-moss-900/40 to-transparent" />
 
       <div className="relative mx-auto max-w-3xl px-6 text-center">
         <span className="section-label">Booking</span>

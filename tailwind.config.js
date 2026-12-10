@@ -24,11 +24,11 @@ export default {
           700: '#343735',
           800: '#1f211f',
           900: '#121312',
-          950: '#0a0b0a',
+          950: '#0e100e',
         },
         // deep mossy green-black, used for shadow/background tinting
         moss: {
-          950: '#0b1309',
+          950: '#0f1a0c',
           900: '#13200f',
           800: '#1c2e15',
           700: '#28401d',

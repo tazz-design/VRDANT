@@ -12,7 +12,8 @@ function App() {
   return (
     <>
       <Nav />
-      <main>
+      {/* one continuous backdrop for every section, drifting between concrete and moss tones */}
+      <main className="page-backdrop">
         <HeroSection />
         <AboutSection />
         <MusicSection />

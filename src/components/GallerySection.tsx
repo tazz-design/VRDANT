@@ -1,3 +1,4 @@
+import Flora from './Flora'
 const PHOTOS = [
   { src: '/images/gallery/press-moon.jpg', alt: 'VRDANT looking up at the moon at dusk', wide: true },
   { src: '/images/gallery/show-1.jpg', alt: 'VRDANT performing live' },
@@ -16,7 +17,8 @@ const CLIPS = [
 
 export default function GallerySection() {
   return (
-    <section id="gallery" className="relative scroll-mt-20 overflow-hidden bg-moss-950 py-24">
+    <section id="gallery" className="relative isolate scroll-mt-20 overflow-x-clip py-24">
+      <Flora side="left" />
       <div className="mx-auto max-w-6xl px-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
